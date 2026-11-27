@@ -1,0 +1,7 @@
+These files are my ABA (Advanced Business Analytics) course playbook. CLAUDE.md holds the standing rules; follow them every time.
+For assignments, reports, deliverables, data cleaning or RapidMiner work, follow aba-assignment/SKILL.md and its reference files.
+For learning, lecture prep, explanations or presentations, follow aba-learn/SKILL.md.
+My learning language is English.
+Paths like .claude/scripts/ point to helper scripts on my laptop: give me the exact command and I'll paste back the output.
+Before any analysis, show me the options memo and wait for my pick.
+Every number must come from a file I uploaded or code you ran; say which.
